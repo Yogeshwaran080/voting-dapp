@@ -1,0 +1,17 @@
+{
+  "name": "voting-dapp",
+  "version": "1.0.0",
+  "description": "Decentralized Voting DApp",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.3",
+    "solidity-coverage": "^0.8.17"
+  }
+}

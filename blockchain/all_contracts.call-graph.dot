@@ -1,0 +1,19 @@
+strict digraph {
+rankdir="LR"
+node [shape=box]
+subgraph cluster_164_Voting {
+label = "Voting"
+"164_vote" [label="vote"]
+"164_createProposal" [label="createProposal"]
+"164_getProposal" [label="getProposal"]
+}subgraph cluster_solidity {
+label = "[Solidity]"
+"revert InvalidProporsalName()" 
+"revert DuplicateVote()" 
+"revert ProposalNotFound()" 
+"164_vote" -> "revert ProposalNotFound()"
+"164_createProposal" -> "revert InvalidProporsalName()"
+"164_getProposal" -> "revert ProposalNotFound()"
+"164_vote" -> "revert DuplicateVote()"
+}
+}
